@@ -30,7 +30,6 @@
             Curiosity, precision and making the difference are what I look for in every
             experience. In my free time, I enjoy practicing photography, gaming and swimming.</p>
             <div class="mt-2 text-center md:text-left">
-                <a class="link-text" href="static/cv.pdf" target="_blank">Read my CV</a> <i class="fa fa-circle"></i>
                 <a class="link-social" href="https://www.linkedin.com/in/francesco-balducci382/" target="_blank">
                     <i class="fa fa-linkedin-square"></i>
                 </a>
@@ -58,13 +57,13 @@
                         <span class="keyword">PyTorch</span>
                         <span class="keyword">Transformer</span>
                         <span class="keyword">Information Retrieval</span>
-                        <span class="keyword">HPC</span>
+                        <span class="keyword">DPR</span>
                     </span>
                     <i class="fa fa-chevron-down project-chevron" aria-hidden="true"></i>
                 </summary>
                 <div class="project-body">
                     <div class="project-body-inner">
-                        <p class="project-description">In a group of 4 people, we implemented different passage retrieval methods from scratch (TF-IDF, BM25 and a Dense Passage Retriever, or DPR, based on two Transformer encoders) and benchmarked them on the FiQA and SQuAD datasets via recall@10, precision@10 and MRR@10. It wasn't requested, but we also ran a grid search of 54 configurations per dataset on the HPC, aiming to reproduce the results of the original paper. BM25 ended up being the strongest method (recall@10 of 0.92 on SQuAD), while DPR stayed below, probably because it learned from only 6,000 training queries. We also plotted the attention maps of the trained encoder to see which words get the most attention.
+                        <p class="project-description">In a group of 4 people, we implemented different passage retrieval methods from scratch (TF-IDF, BM25 and a Dense Passage Retriever, or DPR, based on two Transformer encoders) and benchmarked them on the FiQA and SQuAD datasets via recall@10, precision@10 and MRR@10. It wasn't requested, but we also ran a grid search of 54 configurations per dataset on the HPC, aiming to reproduce the results of the original paper. BM25 ended up being the strongest method (recall@10 of 0.92 on SQuAD), while DPR stayed below, probably because it learned from only 6,000 training queries. We also plotted the attention maps of the trained encoder to see if the attention flow made sense with the contextual meaning arising in the learned model.
 
                             I led the DPR part and coordinated the teamwork (e.g. finding the teammates, scheduling the meetings). Only the Transformer was covered in class, so I researched DPR on my own and documented its theory in the report (e.g. contrastive learning with in-batch negatives). I also created a model- and dataset-agnostic PyTorch codebase that handles the configuration through the Hydra framework, the training loop for two separate encoders, and saving and loading embeddings, checkpoints and results.
 
@@ -100,7 +99,7 @@
                 </summary>
                 <div class="project-body">
                     <div class="project-body-inner">
-                        <p class="project-description">I proposed to my team to work on the publicly available votes of the Danish Parliament (Folketinget Open Data API), in order to find possible mavericks, i.e. MPs who vote more similarly to another party than to their own. I'm into politics and its dynamics, and it was the chance to apply clustering methods learned in class and during my exchange in Australia, such as Louvain and DBSCAN.
+                        <p class="project-description">I proposed to my group of 5 people to work on the publicly available votes of the Danish Parliament (Folketinget Open Data API), in order to find possible mavericks, i.e. MPs who vote more similarly to another party than to their own. I'm into politics and its dynamics, and it was the chance to apply clustering methods learned in class and during my exchange in Australia, such as Louvain and DBSCAN.
 
                             My part was about obtaining the data, which was new to me since I had never created a dataset myself. I read the API documentation and built the pipeline that eventually created the dataset of 197 MPs × 1,063 voting sessions. This exploratory work was essential to the team, because I had to keep in mind all the upcoming tasks and prepare the data accordingly, e.g. deciding the minimum number of sessions to retain an MP.
 
@@ -115,6 +114,41 @@
                         <a class="gh-link-button" href="https://github.com/BalducciFrancesco/02807-danish-parliament-mavericks" target="_blank" aria-label="GitHub repository">
                             <i class="fa fa-github"></i>
                         </a>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <details class="project-card">
+                <summary class="project-summary">
+                    <i class="fa fa-balance-scale project-icon" aria-hidden="true"></i>
+                    <div class="project-heading">
+                        <span class="project-title">Auditing Fairness and Explainability in AI Models</span>
+                        <span class="project-subtitle">02517 Responsible AI: Algorithmic Fairness and Explainability <i class="fa fa-circle"></i> DTU</span>
+                    </div>
+                    <span class="project-keywords">
+                        <span class="keyword">Fairness</span>
+                        <span class="keyword">Explainability</span>
+                        <span class="keyword">Bias</span>
+                        <span class="keyword">Benchmarking</span>
+                        <span class="keyword">CBM</span>
+                    </span>
+                    <i class="fa fa-chevron-down project-chevron" aria-hidden="true"></i>
+                </summary>
+                <div class="project-body">
+                    <div class="project-body-inner">
+                        <p class="project-description">This was definitely the coolest course I have taken so far, because it was about rethinking what a "good model" is: a good AUROC might be covering group-based performance issues, e.g. in false positives for an underrepresented group. I worked in a really nice team of 3 friends, small but responsible (as the course), on 4 assignments. They were challenging, as they were many, and we all had to agree on a common storytelling for the posters.
+
+                            We audited and mitigated gender bias in income predictions with Fairlearn, measured stereotypes in language models (RoBERTa, DeBERTa, Qwen3) on the BBQ benchmark, and explained models on chest X-rays and their reports with Grad-CAM, linear probes and counterfactual edits. I made sure to be able to code also the parts I wasn't writing about, both because of personal interest and because they were part of the oral exam. The final grade was 10.
+
+                            The most interesting part I wrote about was Concept Bottleneck Models (CBMs), where a model is limited in its expressiveness so that humans can understand what path it followed. Of the three we trained to diagnose skin lesions, the one with the best accuracy on paper (46% balanced) was also the least explainable: its concepts were at chance level (AUC of 0.51) and correcting them made the diagnosis worse. Trusting its explanations could have been dangerous.</p>
+                    <figure class="mb-4">
+                        <a href="static/rai_cbm_corrections.png" target="_blank">
+                            <img class="w-full rounded-lg bg-white p-3" src="static/rai_cbm_corrections.png" width="1569" height="520" loading="lazy" alt="Line chart of balanced accuracy as a simulated clinician corrects 0 to 7 concepts: the independent and sequential models improve to about 45%, while the joint model falls from 46% to chance level (20%)"/>
+                        </a>
+                    </figure>
+                    <div class="project-links">
+                        <a class="link-button" href="static/rai_assignment.pdf" target="_blank">See the Project Posters</a>
                         </div>
                     </div>
                 </div>
