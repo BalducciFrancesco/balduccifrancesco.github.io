@@ -171,11 +171,6 @@ main {
     background: rgba(255, 255, 255, 0.5);
 }
 
-/* only the first two tags are shown, so they fit on one line: reorder them in the HTML to change which */
-.keyword:nth-child(n + 3) {
-    display: none;
-}
-
 .project-chevron {
     grid-column: 3;
     grid-row: 1 / -1;
@@ -287,7 +282,20 @@ main {
     transform-origin: 0 0;
 }
 
+/* below this width not all tags fit on one line, so only the first two are shown */
+@media (max-width: 700px) {
+    .keyword:nth-child(n + 3) {
+        display: none;
+    }
+}
+
 @media (max-width: 450px) {
+    .keyword {
+        padding: 3px 6px;
+        font-size: 0.6rem;
+        letter-spacing: 0;
+    }
+
     .project-summary {
         column-gap: 12px;
         row-gap: 8px;
