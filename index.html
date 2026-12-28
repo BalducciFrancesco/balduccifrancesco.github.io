@@ -49,6 +49,44 @@
 
             <details class="project-card">
                 <summary class="project-summary">
+                    <i class="fa fa-search project-icon" aria-hidden="true"></i>
+                    <div class="project-heading">
+                        <span class="project-title">Dense Passage Retrieval with Transformer Encoders</span>
+                        <span class="project-subtitle">02456 Deep Learning <i class="fa fa-circle"></i> DTU</span>
+                    </div>
+                    <span class="project-keywords">
+                        <span class="keyword">PyTorch</span>
+                        <span class="keyword">Transformer</span>
+                        <span class="keyword">Information Retrieval</span>
+                        <span class="keyword">HPC</span>
+                    </span>
+                    <i class="fa fa-chevron-down project-chevron" aria-hidden="true"></i>
+                </summary>
+                <div class="project-body">
+                    <div class="project-body-inner">
+                        <p class="project-description">In a group of 4 people, we implemented different passage retrieval methods from scratch (TF-IDF, BM25 and a Dense Passage Retriever, or DPR, based on two Transformer encoders) and benchmarked them on the FiQA and SQuAD datasets via recall@10, precision@10 and MRR@10. It wasn't requested, but we also ran a grid search of 54 configurations per dataset on the HPC, aiming to reproduce the results of the original paper. BM25 ended up being the strongest method (recall@10 of 0.92 on SQuAD), while DPR stayed below, probably because it learned from only 6,000 training queries. We also plotted the attention maps of the trained encoder to see which words get the most attention.
+
+                            I led the DPR part and coordinated the teamwork (e.g. finding the teammates, scheduling the meetings). Only the Transformer was covered in class, so I researched DPR on my own and documented its theory in the report (e.g. contrastive learning with in-batch negatives). I also created a model- and dataset-agnostic PyTorch codebase that handles the configuration through the Hydra framework, the training loop for two separate encoders, and saving and loading embeddings, checkpoints and results.
+
+                            It was one of the most satisfying projects because of the way the teamwork went. I had already taken many preparatory courses, so I could dedicate myself fully to understanding the code and supporting my teammates with code reviews and theoretical explanations.</p>
+                    <figure class="mb-4">
+                        <a href="static/dl_attention_maps.png" target="_blank">
+                            <img class="w-full rounded-lg" src="static/dl_attention_maps.png" width="1530" height="744" loading="lazy" alt="Eight attention heatmaps of the DPR query encoder: in layer 1 each token attends mostly to a single other token, in layer 6 all tokens attend to the same few words"/>
+                        </a>
+                        <figcaption class="project-subtitle mt-2 text-center">Attention maps of the trained query encoder (first and last layer) for the FiQA question "1 EIN doing business under multiple business names"</figcaption>
+                    </figure>
+                    <div class="project-links">
+                        <a class="link-button" href="static/dl_assignment.pdf" target="_blank">Read the Project Report</a>
+                        <a class="gh-link-button" href="https://github.com/BalducciFrancesco/02456-retrieval-project" target="_blank" aria-label="GitHub repository">
+                            <i class="fa fa-github"></i>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <details class="project-card">
+                <summary class="project-summary">
                     <i class="fa fa-cubes project-icon" aria-hidden="true"></i>
                     <div class="project-heading">
                         <span class="project-title">Personalised Multi-Modal Agent System for Bias Analysis</span>
