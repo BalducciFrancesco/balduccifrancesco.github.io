@@ -73,7 +73,6 @@
                         <a href="static/dl_attention_maps.png" target="_blank">
                             <img class="w-full rounded-lg" src="static/dl_attention_maps.png" width="1530" height="744" loading="lazy" alt="Eight attention heatmaps of the DPR query encoder: in layer 1 each token attends mostly to a single other token, in layer 6 all tokens attend to the same few words"/>
                         </a>
-                        <figcaption class="project-subtitle mt-2 text-center">Attention maps of the trained query encoder (first and last layer) for the FiQA question "1 EIN doing business under multiple business names"</figcaption>
                     </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/dl_assignment.pdf" target="_blank">Read the Project Report</a>
@@ -110,7 +109,6 @@
                         <a href="static/ctds_irt_clusters.png" target="_blank">
                             <img class="w-full max-w-lg mx-auto rounded-lg" src="static/ctds_irt_clusters.png" width="965" height="842" loading="lazy" alt="Scatter plot of the MPs on two latent traits, colored by party, with three k-means clusters outlined: the government, the left-wing opposition and the right-wing opposition"/>
                         </a>
-                        <figcaption class="project-subtitle mt-2 text-center">Position of each MP estimated by the IRT model, colored by party. The three clusters match the government, the left-wing and the right-wing opposition, while the stars mark the possible mavericks</figcaption>
                     </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/ctds_assignment.pdf" target="_blank">Read the Project Report</a>
@@ -144,6 +142,11 @@
                             The work involved designing the full end-to-end pipeline: collecting and preparing the watch-history data, processing titles and thumbnails, generating embeddings and building the vector index used for later retrieval. I also developed custom tools for similarity search, session retrieval, bias-analysis sub-agents and evaluated the system's accuracy through a handcrafted LLM-as-a-Judge pipeline.
                                 
                             To better benchmark the contribution of each component, I set up an ablation study to test how the system changed when features such as multi-modality, sub-agents, and fusion indexing were removed. I also built a public web interface that allows anyone to interact with the agent. The project was graded 15/15 for code and 18/20 for the report.</p>
+                    <figure class="mb-4">
+                        <a href="static/athdd_web_interface.png" target="_blank">
+                            <img class="w-full max-w-sm mx-auto rounded-lg" src="static/athdd_web_interface.png" width="835" height="985" loading="lazy" alt="Chat interface of the agent: the user uploads a video thumbnail and gets the titles of similar videos from the watch history"/>
+                        </a>
+                    </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/athdd_assignment.pdf" target="_blank">Read the Project Report</a>
                         <a class="gh-link-button" href="https://github.com/BalducciFrancesco/INFS4205-Personalised-Multimodal-Agent-System" target="_blank" aria-label="GitHub repository">
@@ -176,6 +179,11 @@
                             I implemented three approaches: a neighborhood-based method (Common Neighbors), a community-based method (Spectral Clustering) and an embedding-based method (Graph Convolutional Network). Since the target labels were not directly known for the test set, I came up with a cross-validation setup on a labeled split in order to select the most best performing method for prediction.
 
                             A key part was comparing the strengths and weaknesses of each method, considering trade-offs like interpretability, flexibility, and accuracy. The project gave me hands-on experience with graph modeling, spectral methods, with a very interesting look at GNNs. It was also another opportunity to design fair benchmarking setups for problems with missing ground truth.</p>
+                    <figure class="mb-4">
+                        <a href="static/sma_graph_layouts.png" target="_blank">
+                            <img class="w-full rounded-lg" src="static/sma_graph_layouts.png" width="1642" height="808" loading="lazy" alt="The same social graph drawn with eight different layouts, such as spring, circular and spectral"/>
+                        </a>
+                    </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/sma_assignment.pdf" target="_blank">Read the Project Report</a>
                         <a class="gh-link-button" href="https://github.com/BalducciFrancesco/INFS7450-Social-Media-Analytics" target="_blank" aria-label="GitHub repository">
@@ -207,6 +215,11 @@
                             The project involved classical EEG preprocessing methods such as a notch filter and band-pass filtering, as well as spatial filtering with PCA and CSP. I then extracted time-frequency features using Fourier Transformation in order to train and compare two models: a feed-forward neural network and a convolutional neural network. I evaluated and compared the methods in a cross-validation architecture to obtain a reliable comparison of their accuracy.
 
                             This project gave me hands-on experience with EEG analysis, signal processing, and model evaluation on a real-world dataset, while also strengthening my ability to compare neural network approaches in a rigorous way.</p>
+                    <figure class="mb-4">
+                        <a href="static/bci_eeg_signal.png" target="_blank">
+                            <img class="w-full rounded-lg" src="static/bci_eeg_signal.png" width="1678" height="676" loading="lazy" alt="Filtered EEG signal of one trial in the time domain and in the frequency domain, where it peaks around 10 Hz"/>
+                        </a>
+                    </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/bci_assignment.pdf" target="_blank">Read the Project Report</a>
                         <a class="gh-link-button" href="https://github.com/BalducciFrancesco/22053-Motor-Imagery-Miniproject" target="_blank" aria-label="GitHub repository">
@@ -238,6 +251,11 @@
                             I worked on the full pipeline, including stimuli selection, experimental condition design, participant consent collection, preprocessing of the raw heart-rate data, and analyzing the results. The study used SAM ratings, RMSSD-based HRV analysis, Shapiro-Wilk testing, Wilcoxon signed-rank tests, and bootstrapped confidence intervals to rigorously compare the two conditions.
 
                             This project allowed me to apply the knowledge from a previous course on experimental design while also working on physiological data analysis and rigorous statistical evaluation on a real-world dataset.</p>
+                    <figure class="mb-4">
+                        <a href="static/experiment_rmssd.png" target="_blank">
+                            <img class="w-full rounded-lg" src="static/experiment_rmssd.png" width="1178" height="568" loading="lazy" alt="Raincloud plot of the heart rate variability (RMSSD): the distributions for videos believed to be human-generated and AI-generated largely overlap"/>
+                        </a>
+                    </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/experiment_assignment.pdf" target="_blank">Read the Project Report</a>
                         <a class="gh-link-button" href="https://github.com/BalducciFrancesco/02455-Experiment-In-Cognitive-Science" target="_blank" aria-label="GitHub repository">
@@ -269,6 +287,11 @@
                             I contributed to designing, building and analyzing the full experiment pipeline, including the free-recall and serial-recall conditions, the different task variants (e.g., articulatory suppression, chunking, tapping), and the processing of the collected data in Python. Among its points, the analysis considered accuracy, Wilson confidence intervals, and charts to study as well as the impact of the task variants.
 
                             This project provided me with experience on experimental design, behavioral data analysis, and interpreting memory functioning and effects.</p>
+                    <figure class="mb-4">
+                        <a href="static/aihc_free_recall.png" target="_blank">
+                            <img class="w-full rounded-lg" src="static/aihc_free_recall.png" width="1107" height="707" loading="lazy" alt="Bar charts of the correct recalls by position in four free recall conditions: the last items are remembered most, except with a secondary task"/>
+                        </a>
+                    </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/aihc_assignment.pdf" target="_blank">Read the Project Report</a>
                         <a class="gh-link-button" href="https://github.com/BalducciFrancesco/02464-Miniproject-1" target="_blank" aria-label="GitHub repository">
@@ -332,6 +355,11 @@
                             In particular, I compared the impact of different normalization factors and examined how mpg relates to variables such as cylinders, displacement, horsepower, weight, and acceleration using pairplots, boxplots, histograms, and correlation matrices to explore the structure of the data. I then applied PCA to reduce the dimensionality of the dataset while preserving most of the variance, and used it to carry out regression and classification tasks.
 
                             For the regression part, I compared simple ridge regression with an artificial neural network against a simple baseline using two-fold cross-validation. For the classification part, I compared multinomial logistic regression and an artificial neural network for predicting car origin, also with a two-level cross-validation setup. This project gave me crucial experience with pre-processing, feature extraction, model selection and comparison in a structured pipeline.</p>
+                    <figure class="mb-4">
+                        <a href="static/ml_pca.png" target="_blank">
+                            <img class="w-full max-w-lg mx-auto rounded-lg" src="static/ml_pca.png" width="1357" height="985" loading="lazy" alt="Scatter plot of the cars on the first two principal components, colored by fuel efficiency, which increases along the first component"/>
+                        </a>
+                    </figure>
                     <div class="project-links">
                         <a class="link-button" href="static/ml_assignment.pdf" target="_blank">Read the Project Report</a>
                         <a class="gh-link-button" href="https://github.com/BalducciFrancesco/02450-Introduction-to-Machine-Learning-and-Data-Mining" target="_blank" aria-label="GitHub repository">
@@ -372,6 +400,11 @@
                             A major part of the work was modeling the domain and persistence layer, including the relationships between users, tours, stops, tags, reviews, reports, and conversations. I implemented transactional business logic in the service layer and custom JPQL queries for flexible tour search.
                             
                             I key part was applying several design patterns, including Dependency Injection, Singleton, Factory Method, Strategy, and DTO-based decoupling, and implementing tests for the service layer using Spring Boot Test and Mockito.</p>
+                    <figure class="mb-4">
+                        <a href="static/thesis_er_diagram.png" target="_blank">
+                            <img class="w-full max-w-md mx-auto rounded-lg" src="static/thesis_er_diagram.png" width="1518" height="1553" loading="lazy" alt="Entity-relationship diagram of the database, with the tour table at the center"/>
+                        </a>
+                    </figure>
                         <div class="project-links">
                             <a class="link-button" href="static/prova_finale.pdf#page=10" target="_blank">Read the Project Report</a>
                             <a class="gh-link-button" href="https://github.com/BalducciFrancesco/WhatToSee-Apis" target="_blank" aria-label="GitHub repository">
@@ -407,6 +440,11 @@
                             A major part of the work was building the client-side structure for navigation, authentication, and API communication with the back-end. I implemented reusable UI elements such as the tour page and tour card, together with service-based HTTP communication, a custom interceptor for authenticated requests, and route guards for access control.
 
                             A key part was applying several design patterns, including Dependency Injection, Observer, Singleton, and MVC, while keeping the interface maintainable and decoupled from the back-end through DTO communication.</p>
+                    <figure class="mb-4">
+                        <a href="static/thesis_use_cases.png" target="_blank">
+                            <img class="w-full rounded-lg" src="static/thesis_use_cases.png" width="1714" height="812" loading="lazy" alt="Use case diagrams of the application for tourists, guides and moderators"/>
+                        </a>
+                    </figure>
                         <div class="project-links">
                             <a class="link-button" href="static/prova_finale.pdf#page=37" target="_blank">Read the Project Report</a>
                             <a class="gh-link-button" href="https://github.com/BalducciFrancesco/WhatToSee-Ui" target="_blank" aria-label="GitHub repository">
@@ -433,6 +471,11 @@
                 <div class="project-body">
                     <div class="project-body-inner">
                         <p class="project-description">Analog and digital photography focused on portraiture and film aesthetics.</p>
+                    <figure class="mb-4">
+                        <a href="photography/gallery/full/travel/finnish-lapland/IMG_1153.jpg" target="_blank">
+                            <img class="w-full rounded-lg" src="photography/gallery/thumbs/travel/finnish-lapland/IMG_1153.jpg" width="1200" height="800" loading="lazy" alt="Snowy mountains lit by the sunset over a dark lake"/>
+                        </a>
+                    </figure>
                     <div class="project-links">
                         <a class="link-button" href="photography/gallery.html">Gallery</a>
                         <a class="link-button" href="photography/blog.html">ECN-2 Film Development Blog</a>
@@ -450,6 +493,11 @@
                 <div class="project-body">
                     <div class="project-body-inner">
                         <p class="project-description">Stage acting and performance. More content coming soon.</p>
+                    <figure class="mb-4">
+                        <a href="photography/gallery/full/events/zeus-ate-my-daughter-premiere/IMG_9037.jpg" target="_blank">
+                            <img class="w-full max-w-xs mx-auto rounded-lg" src="photography/gallery/thumbs/events/zeus-ate-my-daughter-premiere/IMG_9037.jpg" width="533" height="800" loading="lazy" alt="Actor in a yellow tunic holding an inflatable globe"/>
+                        </a>
+                    </figure>
                     </div>
                 </div>
             </details>
