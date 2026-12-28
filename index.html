@@ -87,6 +87,43 @@
 
             <details class="project-card">
                 <summary class="project-summary">
+                    <i class="fa fa-university project-icon" aria-hidden="true"></i>
+                    <div class="project-heading">
+                        <span class="project-title">Detecting Political Mavericks in the Danish Parliament</span>
+                        <span class="project-subtitle">02807 Computational Tools for Data Science <i class="fa fa-circle"></i> DTU</span>
+                    </div>
+                    <span class="project-keywords">
+                        <span class="keyword">Dataset Creation</span>
+                        <span class="keyword">Clustering</span>
+                        <span class="keyword">Item Response Theory</span>
+                    </span>
+                    <i class="fa fa-chevron-down project-chevron" aria-hidden="true"></i>
+                </summary>
+                <div class="project-body">
+                    <div class="project-body-inner">
+                        <p class="project-description">I proposed to my team to work on the publicly available votes of the Danish Parliament (Folketinget Open Data API), in order to find possible mavericks, i.e. MPs who vote more similarly to another party than to their own. I'm into politics and its dynamics, and it was the chance to apply clustering methods learned in class and during my exchange in Australia, such as Louvain and DBSCAN.
+
+                            My part was about obtaining the data, which was new to me since I had never created a dataset myself. I read the API documentation and built the pipeline that eventually created the dataset of 197 MPs × 1,063 voting sessions. This exploratory work was essential to the team, because I had to keep in mind all the upcoming tasks and prepare the data accordingly, e.g. deciding the minimum number of sessions to retain an MP.
+
+                            I also implemented logistic Item Response Theory (IRT), a method not covered in class that estimates each MP's latent political position from the votes alone. I had to read about it thoroughly, implement it and document how it works and why we picked it. It predicted 96% of the hidden votes and, together with k-means, recovered the three political blocs (ARI of 0.94). Mavericks were harder to detect instead, as party dissent is below 1%.</p>
+                    <figure class="mb-4">
+                        <a href="static/ctds_irt_clusters.png" target="_blank">
+                            <img class="w-full max-w-lg mx-auto rounded-lg" src="static/ctds_irt_clusters.png" width="965" height="842" loading="lazy" alt="Scatter plot of the MPs on two latent traits, colored by party, with three k-means clusters outlined: the government, the left-wing opposition and the right-wing opposition"/>
+                        </a>
+                        <figcaption class="project-subtitle mt-2 text-center">Position of each MP estimated by the IRT model, colored by party. The three clusters match the government, the left-wing and the right-wing opposition, while the stars mark the possible mavericks</figcaption>
+                    </figure>
+                    <div class="project-links">
+                        <a class="link-button" href="static/ctds_assignment.pdf" target="_blank">Read the Project Report</a>
+                        <a class="gh-link-button" href="https://github.com/BalducciFrancesco/02807-danish-parliament-mavericks" target="_blank" aria-label="GitHub repository">
+                            <i class="fa fa-github"></i>
+                        </a>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <details class="project-card">
+                <summary class="project-summary">
                     <i class="fa fa-cubes project-icon" aria-hidden="true"></i>
                     <div class="project-heading">
                         <span class="project-title">Personalised Multi-Modal Agent System for Bias Analysis</span>
