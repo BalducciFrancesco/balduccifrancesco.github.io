@@ -171,6 +171,11 @@ main {
     background: rgba(255, 255, 255, 0.5);
 }
 
+/* only the first two tags are shown, so they fit on one line: reorder them in the HTML to change which */
+.keyword:nth-child(n + 3) {
+    display: none;
+}
+
 .project-chevron {
     grid-column: 3;
     grid-row: 1 / -1;
@@ -268,6 +273,18 @@ main {
     vertical-align: middle;
     margin: 0 4px;
     opacity: 0.8;
+}
+
+/* the embedded chart has a fixed size of 650 x 430, scaled to 90% to fit the card (it scrolls sideways on phones) */
+.chart-embed {
+    overflow: auto hidden;
+}
+
+.chart-embed iframe {
+    max-width: none;
+    margin: 0 -65px -43px 0;
+    transform: scale(0.9);
+    transform-origin: 0 0;
 }
 
 @media (max-width: 450px) {
